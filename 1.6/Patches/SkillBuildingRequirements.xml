@@ -56,7 +56,7 @@
     <value>
       <li Class="ProgressionEducation.SkillBuildingRequirement">
         <requiredBuildings>
-          <li>SchoolDesk</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">SchoolDesk</li>
           <li>PE_StoneSchoolDesk</li>
           <li>PE_TouchscreenSchoolDesk</li>
         </requiredBuildings>
@@ -70,7 +70,7 @@
     <value>
       <li Class="ProgressionEducation.SkillBuildingRequirement">
         <requiredBuildings>
-          <li>SchoolDesk</li>
+          <li MayRequire="Ludeon.RimWorld.Biotech">SchoolDesk</li>
           <li>PE_StoneSchoolDesk</li>
           <li>PE_TouchscreenSchoolDesk</li>
         </requiredBuildings>
