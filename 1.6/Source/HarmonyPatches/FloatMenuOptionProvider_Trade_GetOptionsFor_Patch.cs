@@ -10,9 +10,10 @@ public static class FloatMenuOptionProvider_Trade_GetOptionsFor_Patch
 {
     public static IEnumerable<FloatMenuOption> Postfix(IEnumerable<FloatMenuOption> __result, Pawn clickedPawn, FloatMenuContext context)
     {
-        var isMute = clickedPawn.CanHaveProficiencies()
+        var negotiator = context.FirstSelectedPawn;
+        var isMute = negotiator.CanHaveProficiencies()
                      && ProficiencyUtility.IsTrackEnabled(DefsOf.PE_SpeechTrack)
-                     && ProficiencyUtility.GetCurrentTier(clickedPawn, DefsOf.PE_SpeechTrack) == DefsOf.PE_MuteTier;
+                     && ProficiencyUtility.GetCurrentTier(negotiator, DefsOf.PE_SpeechTrack) == DefsOf.PE_MuteTier;
 
         foreach (var opt in __result)
         {
@@ -22,7 +23,7 @@ public static class FloatMenuOptionProvider_Trade_GetOptionsFor_Patch
                 var cannotPrioritizeSocial = "CannotPrioritizeWorkTypeDisabled".Translate(socialLabel);
                 if (opt.Label.Contains(cannotPrioritizeSocial))
                 {
-                    opt.Label = "PE_CannotTradeMute".Translate(clickedPawn.LabelShort);
+                    opt.Label = "PE_CannotTradeMute".Translate(negotiator.LabelShort);
                 }
             }
             yield return opt;
