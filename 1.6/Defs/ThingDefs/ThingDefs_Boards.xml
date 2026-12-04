@@ -87,7 +87,7 @@
             </shadowData>
         </graphicData>
         <descriptionHyperlinks>
-            <ThingDef>SchoolDesk</ThingDef>
+            <ThingDef MayRequire="Ludeon.RimWorld.Biotech">SchoolDesk</ThingDef>
         </descriptionHyperlinks>
         <altitudeLayer>Building</altitudeLayer>
         <designationCategory>Ferny_Education</designationCategory>
@@ -155,7 +155,7 @@
             </shadowData>
         </graphicData>
         <descriptionHyperlinks>
-            <ThingDef>SchoolDesk</ThingDef>
+            <ThingDef MayRequire="Ludeon.RimWorld.Biotech">SchoolDesk</ThingDef>
         </descriptionHyperlinks>
         <altitudeLayer>Building</altitudeLayer>
         <uiOrder>4</uiOrder>
@@ -228,7 +228,7 @@
             </shadowData>
         </graphicData>
         <descriptionHyperlinks>
-            <ThingDef>SchoolDesk</ThingDef>
+            <ThingDef MayRequire="Ludeon.RimWorld.Biotech">SchoolDesk</ThingDef>
         </descriptionHyperlinks>
         <altitudeLayer>Building</altitudeLayer>
         <designationCategory>Ferny_Education</designationCategory>

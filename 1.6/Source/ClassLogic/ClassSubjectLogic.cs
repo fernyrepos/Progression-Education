@@ -111,7 +111,8 @@ public abstract class ClassSubjectLogic : IExposable
     public virtual void ApplyTeachingTick(Pawn student, JobDriver_Teach jobDriver, int delta)
     {
         var teacher = jobDriver.pawn;
-        if (jobDriver.taughtSkill is SkillDef taughtSkill
+        if (ModsConfig.BiotechActive
+            && jobDriver.taughtSkill is SkillDef taughtSkill
             && teacher.IsHashIntervalTick(InteractionInterval, delta))
         {
             teacher.interactions.TryInteractWith(student,
